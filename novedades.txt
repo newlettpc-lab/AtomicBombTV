@@ -1,0 +1,29 @@
+﻿===================================================================
+ATOMICBOMB TV - VERSIÓN OFICIAL 2.0.0 (DICIEMBRE 2026)
+===================================================================
+
+[GRAN LANZAMIENTO Versión Oficial 2.0.0 - Lanzamiento Multiplataforma]
+Disponible para: macOS, Android TV / TV Box, Android Móvil y PC (Windows)
+
+Las 5 Grandes Novedades de esta Versión:
+
+1. Nueva Versión Oficial para macOS:
+   - AtomicBombTV llega por fin a ordenadores Mac, compatible tanto con los modelos más recientes como con los anteriores.
+   - Lista para abrir y disfrutar al instante, con su propia aplicación, avisos de nuevas versiones y envío directo a tu televisor.
+
+2. Nuevo Diseño V2 (Estilo Rojo y Nuevo Logotipo):
+   - Estrenamos imagen en todas las plataformas con una paleta roja más elegante, tonos oscuros cómodos para la vista y nuestro nuevo logotipo oficial.
+   - Una apariencia más limpia, cuidada y uniforme tanto en el televisor como en el móvil y el ordenador.
+
+3. Máxima Fluidez y Estabilidad en Android TV:
+   - Reproducción mucho más suave y estable en televisores y TV Box, eliminando cortes, parpadeos en negro y cierres inesperados.
+   - Todos los canales arrancan con sonido desde el primer segundo, con carga más rápida, aviso limpio con el nombre del canal y control de volumen integrado.
+
+4. Interfaz Mejorada y Más Cómoda de Usar:
+   - Nueva pantalla de inicio con accesos rápidos, secciones de Favoritos y Vistos Recientemente que avisan cuando un evento ha terminado, y botón "Detener" para volver al menú al instante.
+   - Controles de volumen, silencio y calidad de vídeo (Alta, Media y Ahorro) siempre a mano directamente en la barra del reproductor.
+
+5. Canales de España Mejor Ordenados y Experiencia Más Fiable:
+   - Lista de deportes y televisión de España reorganizada de forma clara y limpia, eliminando duplicados extranjeros y enlaces que ya no funcionan.
+   - En móvil la emisión continúa sin problemas al volver a la aplicación, con mejoras generales de estabilidad, actualizaciones automáticas y aviso legal integrado.
+===================================================================
