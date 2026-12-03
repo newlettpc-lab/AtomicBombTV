@@ -3,5 +3,5 @@
 # Valores permitidos:
 #   block=0  -> Aplicacion habilitada normalmente
 #   block=1  -> Aplicacion bloqueada remotamente en todos los dispositivos
-block=1
-reason=Aplicación bloqueada por mantenimiento, para el lanzamiento de la versión 2.0 (3/12/2026 - 13:00h)  
+block=0
+reason=
